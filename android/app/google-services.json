@@ -1,0 +1,154 @@
+{
+  "project_info": {
+    "project_number": "955347870237",
+    "project_id": "test-6fa9d",
+    "storage_bucket": "test-6fa9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955347870237:android:82162d967ed341f36a5cf4",
+        "android_client_info": {
+          "package_name": "com.example.bai1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955347870237-ttc5bdjapis9n79rk397aveufjmakj75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXrlmaSiO8b2lVa3P9dbjiUdgssiy6iR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955347870237-jibh41irfg8h3dhd290jug3t6b8kuv39.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955347870237-2ipnkqmto6fqg7ronqabl2kvkjk0877g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.demo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955347870237:android:7305f5f053fa755f6a5cf4",
+        "android_client_info": {
+          "package_name": "com.example.bai3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955347870237-ttc5bdjapis9n79rk397aveufjmakj75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXrlmaSiO8b2lVa3P9dbjiUdgssiy6iR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955347870237-jibh41irfg8h3dhd290jug3t6b8kuv39.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955347870237-2ipnkqmto6fqg7ronqabl2kvkjk0877g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.demo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955347870237:android:ea1b0ba47c8b2ccc6a5cf4",
+        "android_client_info": {
+          "package_name": "com.example.demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955347870237-ttc5bdjapis9n79rk397aveufjmakj75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXrlmaSiO8b2lVa3P9dbjiUdgssiy6iR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955347870237-jibh41irfg8h3dhd290jug3t6b8kuv39.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955347870237-2ipnkqmto6fqg7ronqabl2kvkjk0877g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.demo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955347870237:android:9a6c4134904591d76a5cf4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "955347870237-ttc5bdjapis9n79rk397aveufjmakj75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXrlmaSiO8b2lVa3P9dbjiUdgssiy6iR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "955347870237-jibh41irfg8h3dhd290jug3t6b8kuv39.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "955347870237-2ipnkqmto6fqg7ronqabl2kvkjk0877g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.demo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
